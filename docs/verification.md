@@ -1,15 +1,18 @@
 # Verification
 
-Define project-specific commands here after choosing a stack.
+## Setup
 
-## Mechanical checks
-- Install: _document actual command_
-- Format/lint: _document actual command_
-- Tests: _document actual command_
-- Build: _document actual command_
+Document the working directory, required tools and versions, and exact setup commands. Include any required shell, services, test data, and environment variable names.
+
+## Automated checks
+
+Give the exact commands to run from the documented directory and note any extra prerequisites. Mark unavailable or inapplicable checks as such.
+
+- **Focused tests** with an example of how to select an affected test or suite.
+- **Broader checks** such as the full test suite, lint, or build, as applicable.
+
+Regression tests should check observable behavior through the affected interface. When practical, confirm that the test reproduces the reported failure before the fix and passes afterward.
 
 ## Manual checks
-List behavior not currently covered by automation and how to verify it.
 
-## Reporting
-For each completed change, report commands run, observed results, and untested risks. Never claim a check passed unless it ran successfully.
+For behavior that needs manual verification, give the starting state, steps, and expected result.

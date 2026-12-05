@@ -1,19 +1,12 @@
 # Technical decision log
 
-Record only decisions likely to matter later. A short entry is better than a ritual document.
+Record choices future contributors will need to understand, such as a change to a public interface, a data boundary, or a compatibility commitment.
 
-## Decision template
+## YYYY-MM-DD — Decision title
 
-### YYYY-MM-DD — Short title
+- **Problem and constraints** that made the decision necessary.
+- **Options** considered and their tradeoffs.
+- **Decision** and why it was chosen.
+- **Consequences** and what would prompt revisiting the choice.
 
-**Problem:** What made a decision necessary?
-
-**Constraints:** Time, compatibility, scale, safety, or maintenance concerns.
-
-**Options:** Alternatives that were actually considered, with their costs.
-
-**Decision:** What we chose and why.
-
-**Consequences:** What improved, what cost remains, and what would cause us to reconsider.
-
-**Status:** Proposed / accepted / superseded. Distinguish implemented work from a recommendation.
+Include status or a link to a superseding decision when it matters.

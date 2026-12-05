@@ -1,18 +1,15 @@
 # Architecture and boundaries
 
-> Fill this document with facts about the specific project. Keep it short; link to more detail when useful.
+> Replace these prompts with project facts and links to relevant code or documentation.
 
-## Purpose
-What problem does this project solve, for whom, and what does success look like?
+## Scope
 
-## Components and data flow
-List major components and how data moves between them. Explain important ownership boundaries.
+Describe who uses the project, what success looks like, and any important non-goals.
 
-## Constraints
-Document security, performance, compatibility, privacy, environment, and delivery constraints that influence decisions.
+## Entry points and boundaries
 
-## Explicit non-goals
-What is not being built now?
+Point to the main entry points, key interfaces, and relevant tests. Describe what each major component owns and how data moves between components.
 
-## Current risks and unknowns
-Distinguish known facts from hypotheses and questions still to investigate.
+## Constraints and open questions
+
+Record constraints that affect design or delivery. Distinguish confirmed constraints from assumptions and unresolved risks.

@@ -1,15 +1,14 @@
 ---
 name: review-change
-description: Review a proposed code change for correctness, regressions, unnecessary complexity, and verification gaps. Use when asked for a technical review before merging or shipping.
+description: Conduct a structured review of a proposed change for correctness, regressions, unnecessary complexity, and verification gaps.
 ---
 
 # Review a change
 
-1. Read the issue or request and the files changed. Consult project architecture and constraints only where relevant.
-2. Identify correctness and security risks, then compatibility, performance, and maintainability concerns.
-3. Ask whether the change is as small as it can reasonably be. Note broader abstractions that have no present requirement.
-4. Check test coverage against the behavior changed. Run applicable commands from `docs/verification.md` when available.
-5. Report findings **by severity and location**. Distinguish confirmed defects from hypotheses; do not invent line references.
-6. If no issue is found, say so, and state residual risks or checks that were unavailable.
+1. Identify the request, review scope, and comparison baseline. Use the supplied diff or the relevant working tree, branch, or commit.
+2. Compare the diff with the request for missing requirements and unintended scope changes. Check documented conventions and relevant patterns in nearby code.
+3. Trace affected behavior through callers. Prioritize correctness, security, and compatibility. Flag unnecessary complexity and material performance or maintainability risks.
+4. Check whether tests cover changed behavior. Run applicable checks from the [verification guide](../../../docs/verification.md) when possible and capture the results.
+5. Report findings in severity order with the location, impact, and a practical fix or follow-up. Distinguish confirmed defects from suspected risks. If there are no findings, say so and identify what remains unverified.
 
-Do not modify code during a review unless asked to implement a fix.
+Apply fixes only when implementation is requested.
